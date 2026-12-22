@@ -1,6 +1,6 @@
 # Hi, I'm Shivani Bhadauriya 👋
 
-### Computer Science Graduate | Cybersecurity | Networking | Cloud | Generative AI
+### Computer Science Graduate | Generative AI | Cybersecurity | Networking | Cloud 
 
 I’m a Computer Science graduate with hands-on exposure to Generative AI and practical knowledge of Cybersecurity, Networking, Linux, Python and Cloud Computing.
 
